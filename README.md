@@ -46,6 +46,4 @@
 - 🌲 La Cañada Flintridge — [https://www.cityoflcf.org](https://www.cityoflcf.org)  
 - 🦅 Eagle Rock — [https://www.discoverlosangeles.com/eagle-rock](https://www.discoverlosangeles.com/eagle-rock)  
 
----
 
-If you want, I can now format this into a **collapsible section**, a **two‑column layout**, or a **sidebar module** to match the style of your GitHub Page.
